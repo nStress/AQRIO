@@ -88,7 +88,7 @@ English to Romanian is the most polished pair, with extra rules for grammar, exp
 
 ![The Subtitles page, with a line you drag to compare the original with the translation](images/subtitles.jpg)
 
-**Glossary** decides how each name and term appears, per game. **History** keeps every translated line, so you can search, correct and export them.
+**Glossary** decides how each name and term appears, per game. **History** keeps every translated line for 90 days, or for as long as you choose, so you can search, correct and export them.
 
 ![The History page with translated lines, filters and saving options](images/history.jpg)
 
