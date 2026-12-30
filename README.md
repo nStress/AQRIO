@@ -106,6 +106,8 @@ You can connect your own API key for Google Cloud Translation, DeepL, Microsoft 
 - **Language packs** are downloaded from Hugging Face when you ask for them.
 - **API keys** are encrypted by Windows for your user account.
 
+The full details are in the [privacy policy](PRIVACY.md).
+
 ## Good to know
 
 - The translation is automatic and makes mistakes, mostly with words that have several meanings and with a character's gender. The glossary helps.
