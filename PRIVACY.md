@@ -1,6 +1,6 @@
 # AQRIO privacy policy
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 AQRIO reads the text of the game on your screen and draws a translation over it. This page says what it reads, what it keeps, what leaves your PC and how you stay in control.
 
@@ -22,6 +22,7 @@ AQRIO doesn't record sound, your keystrokes or your location. It only reacts to 
 - For each game, a few pictures of its screen, used for the previews in the AQRIO window.
 - A technical log, for finding problems.
 - API keys, if you add any. Windows encrypts them for your user account.
+- How many words, characters and requests went to each online translation service each day.
 
 AQRIO uploads none of this. The one exception is what an online translation service needs, if you turn one on; the next section lists it.
 
@@ -36,12 +37,12 @@ AQRIO uploads none of this. The one exception is what an online translation serv
 
 As with any internet connection, these companies also see your IP address.
 
-**Online translation services are off until you add your own API key and pick one.** The choices are Google Cloud Translation, DeepL, Microsoft Translator, Google Gemini, OpenAI and Claude. AQRIO then sends the dialogue line it has to translate and your key, straight to that service. Some services get more, for a better translation:
+**Online translation services are off until you add your own API key and pick one.** The choices are Google Cloud Translation, DeepL, Microsoft Translator, Google Gemini, OpenAI and Claude. AQRIO then sends the text it has to translate and your key, straight to that service. Some services get more, for a better translation:
 
 - DeepL also gets the previous line.
 - Gemini, OpenAI and Claude also get the previous line with its translation, the matching terms from your glossary and the name of the game.
 
-Menus and other text on screen are sent only if you ask for it. Pictures of your screen are never sent. Each service handles what it receives under its own privacy policy.
+If you translate dialogue only, menus and other text on screen aren't sent. If you translate everything, they are sent too. Pictures of your screen are never sent. Each service handles what it receives under its own privacy policy.
 
 - [Google](https://policies.google.com/privacy)
 - [DeepL](https://www.deepl.com/privacy)
@@ -54,11 +55,11 @@ Menus and other text on screen are sent only if you ask for it. Pictures of your
 
 ## Your choices
 
-- **Turn off game pictures:** Settings, App, Get game art from Steam.
-- **Turn off the history or change how long it is kept:** Settings, App, History.
+- **Turn off game pictures:** Settings, General, Get game art from Steam.
+- **Turn off the history or change how long it is kept:** Settings, General, History and privacy.
 - **Delete translated lines:** History, Clear.
 - **Stop using an online service or remove its key:** Languages, Online services.
-- **See or copy everything AQRIO keeps:** Settings, App, Open the data folder.
+- **See or copy everything AQRIO keeps:** Settings, General, Open the data folder.
 - **Delete everything:** if you installed AQRIO from the Microsoft Store, Windows removes its data when you uninstall it. The other installer asks you whether to delete the data.
 
 ## Children

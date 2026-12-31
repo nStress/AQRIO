@@ -8,7 +8,7 @@ It runs on your PC, works with games streamed through GeForce NOW and never touc
 
 ### [Download AQRIO for Windows](https://github.com/nStress/AQRIO/releases/latest)
 
-Version 2.1.1, 1.2 GB. English to Romanian works right after you install it, with no account, no API key and no internet connection.
+Version 2.2.0, 1.2 GB. English to Romanian works right after you install it, with no account, no API key and no internet connection.
 
 ![The same scene twice: the original English subtitle, then the Romanian one AQRIO put in its place](images/before-after.jpg)
 
@@ -39,14 +39,14 @@ You don't need Python or administrator rights. AQRIO was developed and tested on
 
 ## Install
 
-1. Download `AQRIO-2.1.1-setup.exe` from the [latest release](https://github.com/nStress/AQRIO/releases/latest).
+1. Download `AQRIO-2.2.0-setup.exe` from the [latest release](https://github.com/nStress/AQRIO/releases/latest).
 2. Run it. The installer isn't digitally signed, so Windows SmartScreen may show a warning. To continue, choose **More info**, then **Run anyway**.
 3. If you have an NVIDIA card, leave the NVIDIA option on. It moves the translation from the processor to the card.
 
 To check the download first, compare its SHA-256 fingerprint with the one in the release notes:
 
 ```powershell
-Get-FileHash .\AQRIO-2.1.1-setup.exe
+Get-FileHash .\AQRIO-2.2.0-setup.exe
 ```
 
 To update, install the new version over the old one. Your settings, glossaries and language packs stay.
@@ -96,12 +96,12 @@ English to Romanian is the most polished pair, with extra rules for grammar, exp
 
 ## Online services
 
-You can connect your own API key for Google Cloud Translation, DeepL, Microsoft Translator, Google Gemini, OpenAI or Claude. The service charges you at its own rates. If it is slow or doesn't answer, AQRIO translates that line on your PC instead.
+You can connect your own API key for Google Cloud Translation, DeepL, Microsoft Translator, Google Gemini, OpenAI or Claude. The service charges you at its own rates. While a service is on, it translates everything and the offline translator stays off. Home shows how many words you have sent this month, day by day. If the service doesn't answer, the line stays in the game's language and AQRIO asks again when it works.
 
 ## Privacy
 
 - **By default, no game text leaves your PC.** Screenshots never leave it, whatever you turn on.
-- **With an online service on,** your dialogue lines go to that service. The AI services also get the previous line, the matching glossary terms and the name of the game. Menus are sent only if you ask for it.
+- **With an online service on,** the lines AQRIO translates go to that service: dialogue only, or menus too if you translate everything. The AI services also get the previous line, the matching glossary terms and the name of the game.
 - **Game pictures** come from the Steam store. For those, AQRIO sends Steam the name or number of the game. You can turn this off in **Settings**.
 - **Language packs** are downloaded from Hugging Face when you ask for them.
 - **API keys** are encrypted by Windows for your user account.
