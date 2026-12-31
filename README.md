@@ -92,11 +92,17 @@ English to Romanian is the most polished pair, with extra rules for grammar, exp
 
 ![The History page with translated lines, filters and saving options](images/history.jpg)
 
+**Settings** has five groups and a search box that takes you to any setting. Choose the background scene and the accent color, and decide what Home shows.
+
+![The Appearance settings, with the background scenes, their brightness and the accent color](images/settings.jpg)
+
 **Games** finds what you have installed from Steam, Epic Games, GOG, Ubisoft Connect, EA, Battle.net and Xbox. It only reads files on your PC and never signs in to your accounts. Games that aren't in the list work too.
 
 ## Online services
 
 You can connect your own API key for Google Cloud Translation, DeepL, Microsoft Translator, Google Gemini, OpenAI or Claude. The service charges you at its own rates. While a service is on, it translates everything and the offline translator stays off. Home shows how many words you have sent this month, day by day. If the service doesn't answer, the line stays in the game's language and AQRIO asks again when it works.
+
+![The words sent to an online service in the last 14 days, each day a planet that grows with them](images/words.jpg)
 
 ## Privacy
 
